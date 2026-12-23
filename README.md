@@ -4,7 +4,7 @@ BM25 + MiniLM (ONNX) over 20,958 SQuAD paragraphs. Evaluation, limits and code: 
 
 ## Live demo
 
-https://rag-demo-7iru.onrender.com (free Render instance, so the first load can take a minute).
+https://rag-demo-eight-amber.vercel.app (hosted on Vercel, so the first load can be slow).
 
 ## Known limit
 
