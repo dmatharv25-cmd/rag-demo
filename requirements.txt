@@ -1,6 +1,6 @@
-﻿gradio==6.30.0
+gradio==6.30.0
 onnxruntime
-tokenizers
+tokenizers==0.22.2
 numpy
 scipy
 psutil
